@@ -1,0 +1,10 @@
+{
+  "id": 190312129,
+  "created_at": "2026-12-08T03:51:24.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["ohalukdemirhan.r-universe.dev"]
+}
